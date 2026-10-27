@@ -1,5 +1,6 @@
 <p align="center">
   <img src="yourimagelink" width="700"> https://cosmicss.atabook.org/
+<img width="1000" height="1000" alt="image" src="https://github.com/user-attachments/assets/71355073-3dbb-4c56-bbe7-d4bfee33db58" />
 
 <!--
 **Cosmicalwaves/Cosmicalwaves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
