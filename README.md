@@ -1,9 +1,16 @@
 <p align="center">
-   <img src="yourimagelink" width="700"> https://cosmicss.atabook.org/ https://cosmicalwaves.straw.page/
+
+
+
+
+ https://cosmicss.atabook.org/ https://cosmicalwaves.straw.page/
 
   
   
   <img width="387" height="247" alt="image" src="https://github.com/user-attachments/assets/b3faf0c4-7f8b-4da5-ba38-b1af65e0ef85" />  Clyde ily  
+
+<img width="257" height="170" alt="image" src="https://github.com/user-attachments/assets/48e61097-a853-42aa-a99d-927bdd809914" /> The craig to my stan.. <3 hi tommyy
+
 <img width="541" height="295" alt="image" src="https://github.com/user-attachments/assets/c629d77d-87c3-4886-8f69-851a76dc2d0a" /> sillies
 
 <!--
