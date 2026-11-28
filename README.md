@@ -11,7 +11,8 @@
 
 <img width="257" height="170" alt="image" src="https://github.com/user-attachments/assets/48e61097-a853-42aa-a99d-927bdd809914" /> The craig to my stan.. <3 hi tommyy
 
-<img width="541" height="295" alt="image" src="https://github.com/user-attachments/assets/c629d77d-87c3-4886-8f69-851a76dc2d0a" /> sillies
+<img width="541" height="295" alt="image" src="https://github.com/user-attachments/assets/c629d77d-87c3-4886-8f69-851a76dc2d0a" /> sillies   
+<img width="288" height="230" alt="image" src="https://github.com/user-attachments/assets/875d1fd7-2a5e-4739-80e0-2cf14543b061" /> hi dudee
 
 <!--
 **Cosmicalwaves/Cosmicalwaves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
