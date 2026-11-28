@@ -1,7 +1,10 @@
 <p align="center">
-  <img src="yourimagelink" width="700"> https://cosmicss.atabook.org/ https://cosmicalwaves.straw.page/
-<img width="736" height="989" alt="image" src="https://github.com/user-attachments/assets/63d33b78-85e0-4a8e-9810-0c65a2c19239" /> <img width="541" height="295" alt="image" src="https://github.com/user-attachments/assets/7fed9cf6-fb66-468f-b71d-9e3b55aa68bf" />
+   <img src="yourimagelink" width="700"> https://cosmicss.atabook.org/ https://cosmicalwaves.straw.page/
 
+  
+  
+  <img width="387" height="247" alt="image" src="https://github.com/user-attachments/assets/b3faf0c4-7f8b-4da5-ba38-b1af65e0ef85" />  Clyde ily  
+<img width="541" height="295" alt="image" src="https://github.com/user-attachments/assets/c629d77d-87c3-4886-8f69-851a76dc2d0a" /> sillies
 
 <!--
 **Cosmicalwaves/Cosmicalwaves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
