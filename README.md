@@ -5,7 +5,10 @@
 
  https://cosmicss.atabook.org/ https://cosmicalwaves.straw.page/
 
-  <img width="528" height="413" alt="image" src="https://github.com/user-attachments/assets/e935c0db-d4ff-4155-b1c5-9f260f53e184" /> My moon!! 
+  <img width="528" height="413" alt="image" src="https://github.com/user-attachments/assets/e935c0db-d4ff-4155-b1c5-9f260f53e184" />  My moon!! 
+
+
+<img width="176" height="157" alt="image" src="https://github.com/user-attachments/assets/22d92e92-956e-489c-972b-85fb133fc612" /> My moon x2 hehe
 
   
   <img width="387" height="247" alt="image" src="https://github.com/user-attachments/assets/b3faf0c4-7f8b-4da5-ba38-b1af65e0ef85" />  Clyde ily  
