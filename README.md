@@ -18,6 +18,7 @@
 
 <img width="541" height="295" alt="image" src="https://github.com/user-attachments/assets/c629d77d-87c3-4886-8f69-851a76dc2d0a" /> sillies   
 <img width="288" height="230" alt="image" src="https://github.com/user-attachments/assets/875d1fd7-2a5e-4739-80e0-2cf14543b061" /> hi dudee
+<img width="230" height="146" alt="image" src="https://github.com/user-attachments/assets/c072de26-f478-412a-9c09-01c3c4ac1627" /> hello my child
 
 <!--
 **Cosmicalwaves/Cosmicalwaves** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
